@@ -13,6 +13,18 @@
 </details>
 
 
+<table>
+<tr><td colspan="5" align="center"><strong>LIBRARY WAYFINDING / LIVE REPOSITORY PULSE</strong><br><sub>Project-level counters and activity, not account-wide profile totals.</sub></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/stargazers"><img src="https://img.shields.io/github/stars/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept?style=for-the-badge&amp;color=C084FC&amp;logo=github&amp;logoColor=white" alt="Smart-Library-Book-Location-Bot-Design-Concept Stars"></a> <a href="https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/network/members"><img src="https://img.shields.io/github/forks/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept?style=for-the-badge&amp;color=C084FC&amp;logo=github&amp;logoColor=white" alt="Smart-Library-Book-Location-Bot-Design-Concept Forks"></a> <a href="https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/issues"><img src="https://img.shields.io/github/issues/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept?style=for-the-badge&amp;color=C084FC&amp;logo=github&amp;logoColor=white" alt="Smart-Library-Book-Location-Bot-Design-Concept Issues"></a> <a href="https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/graphs/contributors"><img src="https://img.shields.io/github/contributors/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept?style=for-the-badge&amp;color=C084FC&amp;logo=github&amp;logoColor=white" alt="Smart-Library-Book-Location-Bot-Design-Concept Contributors"></a> <a href="https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/pulse"><img src="https://img.shields.io/github/commit-activity/m/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept?style=for-the-badge&amp;color=C084FC&amp;logo=github&amp;logoColor=white" alt="Smart-Library-Book-Location-Bot-Design-Concept Monthly commits"></a></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/pulse">Activity timeline</a> · <a href="https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/graphs/languages">Language mix</a> · <a href="https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/graphs/contributors">Contributor graph</a> · <a href="https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/issues">Issue tracker</a></td></tr>
+</table>
+
+<details><summary>Explore the live project dashboard</summary>
+
+[Repository overview](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept) · [Commit history](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/commits) · [Release history](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/releases)
+
+</details>
+
 ## Overview
 
 This repository describes a wireless concept for tracking the physical location of library books.  
