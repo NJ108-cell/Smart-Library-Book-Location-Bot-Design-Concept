@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept) · [Issues](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/issues) · [Commits](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/commits/main) · [Releases](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>LIBRARY WAYFINDING / SHELF-LEVEL DESIGN</strong><br>A wireless location concept that maps a requested title to its rack and shelf.</td></tr><tr><td><code>BOOK ID</code> → <code>TRANSMITTER</code> → <code>RACK / SHELF</code></td></tr></table>
+
+<details><summary>Reveal the system design layers</summary>
+
+[Components](#core-design-components) · [Working principle](#working-principle-concept-level) · [Future scope](#future-scope)
+
+</details>
+
 
 ## Overview
 
@@ -39,7 +46,7 @@ Use this repository as a design reference; it does not currently provide a runna
 
 ## Detailed documentation
 
-## 🔎 System Overview
+##  System Overview
 
 The **Smart Library Book Location Bot** is a **conceptual design** for an intelligent book tracking system that identifies, verifies, and manages the physical location of books inside a library in real time.
 
@@ -47,7 +54,7 @@ The design uses a **transmitter–receiver–processor** workflow to automatical
 
 ---
 
-## 🧩 Core Design Components
+##  Core Design Components
 
 The proposed system consists of:
 
@@ -60,7 +67,7 @@ Each transmitter emits a **unique signal or ID**, which is detected by nearby re
 
 ---
 
-## ⚙️ Working Principle (Concept Level)
+## ⚙ Working Principle (Concept Level)
 
 1. **Book Identification**  
    - Every book is tagged with a **unique transmitter ID**.  
@@ -90,20 +97,20 @@ Each transmitter emits a **unique signal or ID**, which is detected by nearby re
 
 ---
 
-## 🎯 Design Objectives
+##  Design Objectives
 
 The concept is aimed at:
 
-- 🔍 Improving **library search efficiency**  
-- ✅ Automating **book placement verification**  
-- 📉 Reducing **human error and misplacement**  
-- 📦 Enabling **smart inventory tracking**  
-- 🧭 Supporting **structured navigation** within large library layouts  
-- 🏗️ Providing a **scalable infrastructure model** for future smart libraries  
+-  Improving **library search efficiency**  
+-  Automating **book placement verification**  
+-  Reducing **human error and misplacement**  
+-  Enabling **smart inventory tracking**  
+-  Supporting **structured navigation** within large library layouts  
+-  Providing a **scalable infrastructure model** for future smart libraries  
 
 ---
 
-## 🧱 Conceptual Architecture
+##  Conceptual Architecture
 
 ```mermaid
 flowchart LR
@@ -124,12 +131,12 @@ flowchart LR
 
 ---
 
-## 🧪 Design & Modeling Tools
+##  Design & Modeling Tools
 
 This concept is especially suited for **hardware layout and spatial modeling** using:
 
-- 🧩 **AutoCAD** – for 2D floor plans, rack layouts, wiring paths, and receiver placement grids  
-- 🧱 **SolidWorks** – for 3D modeling of:  
+-  **AutoCAD** – for 2D floor plans, rack layouts, wiring paths, and receiver placement grids  
+-  **SolidWorks** – for 3D modeling of:  
   - Transmitter tag casings  
   - Receiver modules and mounting brackets  
   - Library rack fixtures and integration points  
@@ -143,7 +150,7 @@ These tools help visualize:
 
 ---
 
-## 📐 Physical Layout Considerations (Design Level)
+##  Physical Layout Considerations (Design Level)
 
 - **Receiver Placement Density**  
   - Define spacing along racks and aisles for accurate proximity detection.  
@@ -159,19 +166,19 @@ These tools help visualize:
 
 ---
 
-## 🚀 Future Scope
+##  Future Scope
 
 At a conceptual level, the design can be extended to include:
 
-- 📡 **RFID or IoT-based modules** for improved range and reliability  
-- 📱 **Mobile application integration** for readers and staff  
-- 🧠 **AI-based shelf optimization** to suggest best arrangement patterns  
-- 🗣️ **Voice-assisted search bot** for interactive book queries  
-- 📊 **Analytics dashboards** for circulation patterns and space utilization  
+-  **RFID or IoT-based modules** for improved range and reliability  
+-  **Mobile application integration** for readers and staff  
+-  **AI-based shelf optimization** to suggest best arrangement patterns  
+-  **Voice-assisted search bot** for interactive book queries  
+-  **Analytics dashboards** for circulation patterns and space utilization  
 
 ---
 
-## 🧠 Design Value
+##  Design Value
 
 This project concept highlights:
 
