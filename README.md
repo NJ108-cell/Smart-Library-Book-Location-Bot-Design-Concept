@@ -1,18 +1,43 @@
-<div align="center">
+# Smart Library Book Location Bot
 
-# 📚 Smart Library Book Location Bot – Design Concept
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept?style=flat-square)](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept?style=flat-square&branch=main)](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/commits/main)
 
-### A wireless, intelligent, design-level concept for real-time physical book placement tracking inside modern libraries.
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept) · [Issues](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/issues) · [Commits](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/commits/main) · [Releases](https://github.com/NJ108-cell/Smart-Library-Book-Location-Bot-Design-Concept/releases)
 
-![Domain](https://img.shields.io/badge/Domain-Library%20Automation-1f2937?style=for-the-badge)
-![Discipline](https://img.shields.io/badge/Discipline-System%20Design-0ea5e9?style=for-the-badge)
-![Tech](https://img.shields.io/badge/Focus-Hardware%20Layout%20%26%20Workflow-22c55e?style=for-the-badge)
-![CAD](https://img.shields.io/badge/Tools-AutoCAD-0b63ce?style=for-the-badge&logo=autodesk&logoColor=white)
-![CAD](https://img.shields.io/badge/Tools-SolidWorks-c20e1a?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-</div>
+## Overview
 
----
+This repository describes a wireless concept for tracking the physical location of library books.  
+A transmitter-receiver design is proposed to map books to racks and shelves.  
+The documentation focuses on system design and future implementation rather than a runnable software product.  
+
+## Features
+
+- Represent book placement by rack and shelf.
+- Explore a wireless transmitter-receiver tracking approach.
+- Review proposed architecture, physical layout, and future scope.
+
+## Technology stack
+
+- **Languages / implementation:** No implementation language detected; this repository documents a design concept.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+No runnable application is provided; review the design documentation below.
+
+## Usage
+
+Use this repository as a design reference; it does not currently provide a runnable application.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## 🔎 System Overview
 
